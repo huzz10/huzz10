@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a 21-year-old Final Year B.Tech (AI & DS) student and a passionate data enthusiast. I enjoy working on end-to-end data projects and love exploring how data flows, transforms, and powers intelligent systems.<br><br>I’m an aspiring Data Engineer, fascinated by the architecture, scalability, and automation behind modern data pipelines. My goal is to build robust and efficient systems that turn raw data into meaningful insights.
+I'm a 22-years-old B.Tech (AI & DS) graduate and a passionate data enthusiast. I enjoy working on end-to-end data projects and love exploring how data flows, transforms, and powers intelligent systems.<br><br>I’m an aspiring Data Engineer, fascinated by the architecture, scalability, and automation behind modern data pipelines. My goal is to build robust and efficient systems that turn raw data into meaningful insights.
 
 
 ## 🌐 Socials:
